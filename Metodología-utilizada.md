@@ -1,0 +1,2 @@
+# Metodología utilizada #
+Cómo guía para el proceso de desarrollo se ha utilizado la [Metodología para el Desarrollo de Aplicaciones Informáticas](http://wiki-informatica.fundacite-merida.gob.ve/Metodolog%C3%ADa) publicada por [FUNDACITE Mérida](http://www.fundacite-merida.gob.ve/).
