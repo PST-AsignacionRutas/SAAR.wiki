@@ -2,8 +2,9 @@
 
 Para ingresar los datos de un nuevo chofer, se selecciona la opción registrar la cual activa el formulario de Registrar Chofer.
 ![gestionar_chofer](http://www2.unesur.edu.ve/images/wiki/gestionar_chofer)
-En este formulario se ingresa:
 
+
+En este formulario se ingresa:
 •	Cédula de Identidad, Ejm: V-4258228,
 •	Nombre y Apellido 
 •	Tipo, hace referencia al tipo de asignación que se le va a dar (Rotativo o Fijo)
