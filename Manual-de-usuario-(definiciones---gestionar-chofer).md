@@ -11,3 +11,4 @@ En este formulario se ingresa:
 •	Estatus, hace referencia a la condición si esta Activo, Inactivo, Jubilado entre otros.
 
 Al presionar el botón Registrar  estará guardando los datos del nuevo chofer, sale un mensaje confirmando que el registro se realizo con éxito (¡Registrado! Se registró con éxito un nuevo Chofer) y los campos quedan en blanco esperando un nuevo registro de ser necesario.
+**NOTA:** En todos los formularios el usuario tendrá una ayuda para cada campo a registrar como se pueden ver en la parte inferior de cada  opción . Además se indica con (*)  los campos obligatorios.
