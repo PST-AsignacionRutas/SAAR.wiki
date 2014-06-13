@@ -1,5 +1,5 @@
 # Metodología utilizada #
-****Fundacite para el desarrollo de aplicaciones informáticas****
+**Metodología Fundacite para el desarrollo de aplicaciones informáticas**
 
 Esta metodología se ha ido construyendo en la Unidad de Informática de FUNDACITE Mérida desde el año 2010, y representa el esfuerzo por sistematizar la amplia experiencia que esta Unidad ha acumulado con respecto al desarrollo de aplicaciones informáticas. Las bases de conocimiento de esta metodología se fundamentan principalmente en la “Experiencia en el desarrollo de software en la Unidad de Sistemas e Informática de FUNDACITE Mérida.”1, también se basa en el Manifiesto Ágil, la Metodología de Programación Extrema y algunas características de Scrum.
 ***
