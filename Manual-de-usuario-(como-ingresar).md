@@ -18,7 +18,6 @@ Sistema operativo: Linux o Windows.
 Navegador recomendado:  Firefox Mozilla o Chrome.
 Autorización por parte del departamento de transporte para tener acceso al sistema.
 
-
 **3) INGRESO AL SISTEMA**
 
 
@@ -29,3 +28,4 @@ a) En el navegador se coloca la siguiente dirección www.unesur.edu.ve, ir a ser
 b) En el navegador colocar la dirección 172.17.7.130.
 
 Inmediatamente después, el sistema solicita Usuario y Contraseña, datos que serán proporcionados por el departamento de transporte.
+![ingreso](http://www2.unesur.edu.ve/images/wiki/ingreso_sistema)
